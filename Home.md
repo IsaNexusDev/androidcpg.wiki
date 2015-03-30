@@ -19,7 +19,12 @@ AndroidCPG.apk - Android application: Create albums and upload files (Images and
 #### The instructions are:
 
 1. Install the AndroidCPG Plugin to your Coppermine gallery or ask your Gallery's administrator to do it. If you don't have yet any Coppermine Gallery, look at Coppermine Gallery Website... It's amazing! :-)
-2. Install AndroidCPG to your Android device. Enable Unknown sources, download and install. AndroidCPG is not at GooglePlay™, But it is included at F-Droid (https://f-droid.org) Open Source App Repository. You can install AndroidCPG by installing https://f-droid.org/FDroid.apk to your device and searching for AndroidCPG, Or directly from https://f-droid.org/repo/com.isanexusdev.androidcpg_6.apk. If you need additional instructions, please read http://www.maketecheasier.com/install-applications-without-the-market/. For your safety and freedom, I also include the APK source code. You can choose to compile it yourself.
+2. Install AndroidCPG to your Android device.
+    * Enable Unknown sources, download and install. AndroidCPG is not at GooglePlay™, But it is included at F-Droid (https://f-droid.org) Open Source App Repository.
+    * You can install AndroidCPG by installing https://f-droid.org/FDroid.apk to your device and searching for AndroidCPG, Or directly from https://f-droid.org/repo/com.isanexusdev.androidcpg_6.apk.
+    * If you need additional instructions, please read http://www.maketecheasier.com/install-applications-without-the-market/
+
+    For your safety and freedom, I also include the APK source code. You can choose to compile it yourself.
 3. Open the AndroidCPG main activity, configure it (Coppermine Gallery's host address, username and password) and exit.
 4. Go as example to the Android Gallery, navigate your photos/videos and select one (or several), press Share and choose AndroidCPG. At this point the AndroidCPG share activity will appear.
 5. Select the album to upload (or create a new one) and press Upload Photo/Video. Activity will automatically exit when uploads are done.
